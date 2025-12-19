@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://bjtrofx7ifcc6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfrck"]
+size = Vector2(2000, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ba56"]
+size = Vector2(2000, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vsvp5"]
+size = Vector2(40, 600)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8rbpu"]
+size = Vector2(40, 600)
+
+[node name="Level" type="TileMap"]
+format = 2
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls"]
+modulate = Color(1, 0.9467779, 0.93228275, 1)
+position = Vector2(0, 300)
+shape = SubResource("RectangleShape2D_sfrck")
+debug_color = Color(4.7168137e-06, 0.5983997, 0.72216004, 0.3372549)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Walls"]
+position = Vector2(0, -300)
+shape = SubResource("RectangleShape2D_0ba56")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Walls"]
+position = Vector2(-1000, 0)
+shape = SubResource("RectangleShape2D_vsvp5")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Walls"]
+position = Vector2(1000, 0)
+shape = SubResource("RectangleShape2D_8rbpu")

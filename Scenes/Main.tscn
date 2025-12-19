@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://xrqjxysx01nv"]
+
+[ext_resource type="PackedScene" uid="uid://lp3ocar31lsr" path="res://Scenes/Player.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://bjtrofx7ifcc6" path="res://Scenes/Level.tscn" id="2_idj7w"]
+[ext_resource type="PackedScene" uid="uid://cs466fraawvqh" path="res://Scenes/Enemy.tscn" id="3_kln2b"]
+[ext_resource type="Texture2D" uid="uid://76hja0ciogov" path="res://Art/Whisk_455e7f9518dfa02947147111fea12e67dr.png" id="4_rgh2o"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_r150o")]
+
+[node name="Level" parent="." instance=ExtResource("2_idj7w")]
+
+[node name="Enemy" parent="." instance=ExtResource("3_kln2b")]
+position = Vector2(222, 21)
+target_path = NodePath("../Player")
+
+[node name="Background" type="Sprite2D" parent="."]
+show_behind_parent = true
+texture_repeat = 2
+scale = Vector2(3, 3)
+texture = ExtResource("4_rgh2o")
